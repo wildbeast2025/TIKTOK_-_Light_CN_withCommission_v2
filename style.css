@@ -1,0 +1,15 @@
+
+body{font-family:'Microsoft YaHei';background:#fff;color:#222;text-align:center;margin:0;}
+header{background:#e3f2fd;padding:10px;border-bottom:2px solid #90caf9;}
+.row{margin:10px auto;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;}
+label{font-weight:bold;color:#003366;}
+input,select{padding:5px;border:1px solid #90caf9;border-radius:4px;text-align:center;}
+button{background:#2196f3;color:#fff;border:none;border-radius:5px;padding:8px 14px;margin:8px;cursor:pointer;}
+button:hover{background:#1976d2;}
+#result{margin:15px auto;width:90%;max-width:600px;background:#f9fcff;border:1px solid #90caf9;border-radius:6px;padding:10px;text-align:left;}
+table{width:100%;border-collapse:collapse;margin-top:8px;}
+td,th{border:1px solid #90caf9;padding:6px;text-align:center;}
+th{background:#e6f0ff;}
+.auth{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.9);z-index:9999;}
+.auth-box{background:#fff;border:1px solid #90caf9;padding:20px 30px;border-radius:8px;box-shadow:0 0 10px rgba(0,0,0,0.1);}
+.error{color:red;font-size:13px;}

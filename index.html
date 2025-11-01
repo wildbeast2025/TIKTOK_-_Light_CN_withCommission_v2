@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TIKTOK跨境直邮定价表</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="auth">
+  <div class="auth-box">
+    <h3>🔐 请输入授权密钥</h3>
+    <input type="password" id="pass" placeholder="8888">
+    <button onclick="login()">进入系统</button>
+    <p id="msg" class="error"></p>
+  </div>
+</div>
+
+<header><h1>📦 TIKTOK跨境直邮定价表</h1></header>
+
+<section id="main">
+  <div class="row">
+    <label>站点：</label>
+    <select id="site">
+      <option value="GBP">英国 (GBP)</option>
+      <option value="EUR">欧盟 (EUR)</option>
+      <option value="JPY">日本 (JPY)</option>
+    </select>
+
+    <label>货物类型：</label>
+    <select id="type">
+      <option value="normal">普货</option>
+      <option value="special">特货</option>
+      <option value="sensitive">敏货</option>
+    </select>
+  </div>
+
+  <div class="row">
+    <label>产品成本 (¥)：</label><input id="cost" type="number" value="100">
+    <label>重量 (kg)：</label><input id="weight" type="number" value="1">
+  </div>
+
+  <div class="row">
+    <label>利润率 (%)：</label><input id="profit" type="number" value="30">
+    <label>广告成本 (¥)：</label><input id="adcost" type="number" value="0">
+  </div>
+
+  <div class="row">
+    <label>平台佣金 (%)：</label><input id="commission" type="number" value="8">
+    <label>退货率 (%)：</label><input id="returnRate" type="number" value="2">
+  </div>
+
+  <div class="buttons">
+    <button onclick="calcForward()">📈 正向定价计算</button>
+    <button onclick="calcReverse()">🔄 反推利润计算</button>
+  </div>
+
+  <div id="result"></div>
+</section>
+
+<footer><p>© 2025 跨境大猫 / EBEATLES</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
